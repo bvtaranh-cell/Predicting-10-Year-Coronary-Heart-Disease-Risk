@@ -123,4 +123,3 @@ Check the notebook for the exact dataset path and output locations.
 
 ---
 
-**Note:** This project was completed as part of SAT 5141 – Clinical Decision Support and Modeling. The model is intended for academic and research purposes only.
